@@ -1,0 +1,17 @@
+constant: van-der-waerden-15-3
+bound: lower
+value: 2783
+kind: witness
+witness:
+  format: coloring
+  file: van-der-waerden-15-3-lower-2783.txt
+submitted_by:
+  github: tridentintelfree
+  name: J.B. Horton
+date: 2026-12-10
+source: horton-2026-compendium
+notes: >-
+  A 15-colouring of 2782 consecutive integers with no monochromatic 3-term progression, found by
+  paired twin moves from the published 2776 colouring of Roldan-Pensado, Raggi and Garibay (period 1369): local search that recolours two positions together. Found by J.B. Horton with an AI agent
+  (Claude, Anthropic) running the search and checks. Same colouring as https://github.com/tridentintelfree/RNG-coherence-monitor-/blob/0a154bb8b14c0bf06e8ea6c9c63dc9784c071515/research/van-der-waerden/certificates/W_15_3_len2782.cert
+  (letters a-o there are colours 0-14 here).

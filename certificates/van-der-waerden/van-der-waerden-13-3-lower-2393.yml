@@ -1,0 +1,17 @@
+constant: van-der-waerden-13-3
+bound: lower
+value: 2393
+kind: witness
+witness:
+  format: coloring
+  file: van-der-waerden-13-3-lower-2393.txt
+submitted_by:
+  github: tridentintelfree
+  name: J.B. Horton
+date: 2026-12-10
+source: horton-2026-twin-moves
+notes: >-
+  A 13-colouring of 2392 consecutive integers with no monochromatic 3-term progression, found by
+  Heule's 12-colour colouring extended with paired twin moves: local search that recolours two positions together. Found by J.B. Horton with an AI agent
+  (Claude, Anthropic) running the search and checks. Same colouring as https://github.com/tridentintelfree/RNG-coherence-monitor-/blob/0a154bb8b14c0bf06e8ea6c9c63dc9784c071515/research/van-der-waerden/certificates/W_13_3_len2392.cert
+  (letters a-m there are colours 0-12 here).

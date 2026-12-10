@@ -9222,6 +9222,19 @@ horton-2026-twisted-cubic-blocks:
   string: "Twisted cubic blocks: new lower bounds for W(3,10), W(3,17), W(3,26), W(3,27), John Bowen Horton, 2026-12-05"
   date: "2026-12-05"
   doi: "https://doi.org/10.5281/zenodo.24872105"
+
+horton-2026-twin-moves:
+  string: "New lower bounds for five van der Waerden numbers W(r,3) via paired twin-move local search, John Bowen Horton, 2026-12-05"
+  date: "2026-12-05"
+  doi: "https://doi.org/10.5281/zenodo.24853406"
+  notes: "Not peer reviewed. Gives W(11,3) > 1207, W(13,3) > 2392, W(14,3) > 2539 and W(17,3) > 3654, with certificates. Its W(8,3) > 533 was not a record (amaru-2026 had > 534), as a correction on the record says. W(15,3) > 2782 followed in horton-2026-compendium."
+  added_by: tridentintelfree
+
+roldan-pensado-raggi-garibay-2026:
+  string: "E. Roldán-Pensado, M. Raggi, T. Garibay, Bounds for Sidon-Ramsey and van der Waerden numbers, arXiv:2611.41715."
+  date: "2026-11-30"
+  url: "https://arxiv.org/abs/2611.41715"
+  notes: "Not peer reviewed. Table 2 gives W(13,3) > 2389, W(14,3) > 2461, W(15,3) > 2776, W(16,3) > 3237 and W(17,3) > 3602; the last is below mouhib-2026's earlier > 3620. Table 8 attributes W(12,3) > 2329 to heule-2017. Certificates at https://github.com/mraggi/sidon-ramsey-verification."
   added_by: tridentintelfree
 
 horton-2026-compendium:
