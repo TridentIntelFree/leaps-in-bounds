@@ -19,7 +19,7 @@ notes: >-
   agent (Claude, Anthropic) doing the SAT search, computation and verification; the formula came from
   drawing a SAT-found block of size 111 as a 3 x 37 grid. Published on Zenodo, doi:10.5281/zenodo.24872105.
 attestation:
-  by: J.B. Horton (run by Claude, Anthropic)
+  by: tridentintelfree
   checker: https://github.com/tridentintelfree/RNG-coherence-monitor-/blob/0a154bb8b14c0bf06e8ea6c9c63dc9784c071515/research/van-der-waerden/three-colour-3p-family/verify_certificate.py
   evidence: https://github.com/tridentintelfree/RNG-coherence-monitor-/blob/0a154bb8b14c0bf06e8ea6c9c63dc9784c071515/research/van-der-waerden/three-colour-3p-family/W_3_10_len11485614.txt.gz
   command: python3 verify_certificate.py W_3_10_len11485614.txt 111 10
