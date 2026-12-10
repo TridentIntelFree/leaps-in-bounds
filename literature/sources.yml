@@ -9223,3 +9223,9 @@ horton-2026-twisted-cubic-blocks:
   date: "2026-12-05"
   doi: "https://doi.org/10.5281/zenodo.24872105"
   added_by: tridentintelfree
+
+horton-2026-compendium:
+  string: "Twin moves, twisted blocks and their consequences: 24 new lower bounds for van der Waerden and Hales-Jewett numbers, John Bowen Horton, 2026-12-06"
+  date: "2026-12-06"
+  doi: "https://doi.org/10.5281/zenodo.24899245"
+  added_by: tridentintelfree
