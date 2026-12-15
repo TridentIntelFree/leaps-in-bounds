@@ -14,7 +14,7 @@ submitted_by:
 date: '2026-12-15'
 source: kim-2026
 attestation:
-  by: J.B. Horton (tridentintelfree), with Claude (Anthropic) running the check
+  by: tridentintelfree
   checker: https://github.com/TridentIntelFree/RNG-coherence-monitor-/blob/70d6d72058da491b993352d08452c75e8c51b233/research/van-der-waerden/slack-sweep-2026-12-14/modcheck.c
   evidence: https://github.com/TridentIntelFree/RNG-coherence-monitor-/blob/70d6d72058da491b993352d08452c75e8c51b233/research/van-der-waerden/slack-sweep-2026-12-14/van-der-waerden-5-10-lower-13086046370.py
   command: gcc -O3 -o modcheck modcheck.c && python3 van-der-waerden-5-10-lower-13086046370.py | ./modcheck 1 10 126467 && python3 van-der-waerden-5-10-lower-13086046370.py | ./modcheck 2 10 126467 0 11
