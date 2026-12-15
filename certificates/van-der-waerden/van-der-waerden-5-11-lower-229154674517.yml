@@ -1,0 +1,32 @@
+constant: van-der-waerden-5-11
+bound: lower
+value: 229154674517
+kind: witness
+witness:
+  format: generator
+  file: van-der-waerden-5-11-lower-229154674517.py
+  output: coloring
+  output_sha256: 'a041fd558fc813dd055489d4c04837528d22e5b6cb507bd39e6d88f527187d7e'
+  modulus: 1087
+submitted_by:
+  github: tridentintelfree
+  name: J.B. Horton
+date: '2026-12-15'
+source: kim-2026
+attestation:
+  by: J.B. Horton (tridentintelfree), with Claude (Anthropic) running the check
+  checker: https://github.com/TridentIntelFree/RNG-coherence-monitor-/blob/09d9228b38372641f08fcda980c3c8cda3f4bdc3/research/van-der-waerden/carry-through-2026-12-15/check_layers.py
+  evidence: https://github.com/TridentIntelFree/RNG-coherence-monitor-/blob/09d9228b38372641f08fcda980c3c8cda3f4bdc3/research/van-der-waerden/carry-through-2026-12-15/van-der-waerden-5-11-lower-229154674517.py
+  command: python3 check_layers.py van-der-waerden-5-11-lower-229154674517.py van-der-waerden-2-11-lower-193942.txt
+  notes: >-
+    The output is over the 200 MB reader limit, so it is checked by structure, level by level, with the method of
+    has_monochromatic_ap_by_modulus: at each level, each colour's residues mod q hold no 11-term progression mod q
+    (exhaustive, every start and difference), and each column maps the colours below one-to-one, so a progression
+    with q | d reduces to the level below; the bottom 2-colour base decodes to the verified
+    van-der-waerden-2-11-lower-193942 certificate exactly. Controls at length 10 fail at every level. The
+    checker also composes the tables itself and compares them with the generator's first rows. Prefixes of the
+    output pass has_monochromatic_ap_by_modulus here (log: https://github.com/TridentIntelFree/RNG-coherence-monitor-/blob/09d9228b38372641f08fcda980c3c8cda3f4bdc3/research/van-der-waerden/carry-through-2026-12-15/check_log.txt).
+    The evidence file is identical to the generator here.
+notes: >-
+  Kim's Corollary 2.2 (arXiv:2610.32000) applied to W(3,11) >= 210,813,869 (S. Bendkule) with Kim's cubic block mod 1087: integer 1087y + u gets a colour from the five 2-element sets {01,01,02,12,12}, chosen one-to-one among those containing the class of u by the colour of y. Found by J.B. Horton with an AI agent (Claude, Anthropic):
+  a sweep that stacks known blocks over the current table flagged it after Bendkule's +1 improvements.
